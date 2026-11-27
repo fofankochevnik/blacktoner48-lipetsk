@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BlackToner48 | Детейлинг и тонировка в Липецке</title>
+<meta name="description" content="BlackToner48, детейлинг-центр в Липецке: тонировка стёкол, защитная плёнка, керамика, полировка, Bi-LED свет, химчистка и мойка. Переулок Попова, 4/8. Ежедневно 10:00-20:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060607;--bg2:#0E0F11;--bg3:#16171A;--line:#24262B;--txt:#F2F2F0;--mut:#8D9096;--gold:#E3B55B;--gold2:#FFD88A;--gold3:#9C6F22;--ice:#DDE9FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+@media(hover:hover){html{scroll-behavior:smooth}}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 Onest,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Russo One",Onest,sans-serif;font-weight:400;line-height:1.02;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(34px,5.2vw,76px)}
+.g{background:linear-gradient(100deg,var(--gold3),var(--gold2) 40%,var(--gold) 60%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{width:min(1280px,100% - 40px);margin:0 auto}
+.tag{display:inline-flex;align-items:center;gap:12px;font:600 12px Onest;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.tag:before{content:"";width:14px;height:16px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:18px 30px;font:700 15px Onest;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:transform .25s,filter .25s,background .25s,color .25s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-g{background:linear-gradient(100deg,var(--gold3),var(--gold) 45%,var(--gold2));color:#140E04}
+.btn-g:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.btn-o{background:var(--bg3);color:var(--txt);box-shadow:inset 0 0 0 1px #3A3D44}
+.btn-o:hover{background:var(--txt);color:var(--bg)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.hx{clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.sc{background:rgba(6,6,7,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{display:flex;align-items:center;gap:30px;height:84px}
+.logo img{height:54px;width:auto;}
+.nav ul{display:flex;gap:30px;list-style:none;margin-left:auto;font:600 13px Onest;letter-spacing:.14em;text-transform:uppercase;color:#C9CBD0}
+.nav ul a{transition:color .2s}.nav ul a:hover{color:var(--gold)}
+.nav .tel{font:400 18px "Russo One";letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.nav .tel i{width:8px;height:8px;border-radius:50%;background:#3BD47A;box-shadow:0 0 12px #3BD47A}
+
+.hero{position:relative;min-height:min(100vh,980px);display:flex;align-items:flex-end;padding:140px 0 70px;overflow:hidden;isolation:isolate}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,6,7,.92) 0%,rgba(6,6,7,.6) 45%,rgba(6,6,7,.1) 75%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(46px,7.6vw,118px);margin:22px 0 26px}
+.hero h1 span{display:block}
+.hero h1 .o{-webkit-text-stroke:1.5px var(--txt);color:transparent}
+.hero .lead{font-size:clamp(16px,1.4vw,19px);color:#B8BBC1;max-width:560px;margin-bottom:36px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.hframe{position:relative;justify-self:end;width:min(430px,100%)}
+.hframe .hx{aspect-ratio:1/1.1547;overflow:hidden;background:var(--bg3)}
+.hframe img{width:100%;height:100%;object-fit:cover;transform:scale(1.05)}
+.hframe:before{content:"";position:absolute;inset:-14px;background:linear-gradient(140deg,var(--gold2),transparent 40%,transparent 60%,var(--gold3));clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%,2.2% 50%,26.2% 97.9%,73.8% 97.9%,97.8% 50%,73.8% 2.1%,26.2% 2.1%,2.2% 50%,0 50%);opacity:.9}
+.hstats{display:flex;gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.hstats div{flex:1;padding:22px 20px 0 0}
+.hstats div+div{padding-left:20px;border-left:1px solid var(--line)}
+.hstats b{display:block;font:400 clamp(28px,3vw,42px) "Russo One"}
+.hstats small{color:var(--mut);font-size:13px;font-weight:500}
+
+.tick{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:20px 0}
+.tick div{display:flex;width:max-content;animation:tk 40s linear infinite}
+.tick span{font:400 26px "Russo One";text-transform:uppercase;padding:0 34px;display:flex;align-items:center;gap:68px;white-space:nowrap;color:#2E3036}
+.tick span:nth-child(odd){color:var(--txt)}
+.tick span:after{content:"";width:16px;height:18px;background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+section{padding:130px 0;position:relative}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:64px}
+.head h2{margin-top:18px}
+.head p{max-width:420px;color:var(--mut);font-size:17px}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.sv{position:relative;background:var(--bg);padding:38px 34px 34px;min-height:330px;display:flex;flex-direction:column;overflow:hidden;transition:background .4s}
+.sv:before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-90px;background:radial-gradient(circle,rgba(227,181,91,.22),transparent 65%);opacity:0;transition:opacity .4s}
+.sv:hover{background:var(--bg2)}
+.sv:hover:before{opacity:1}
+.sv .n{font:400 14px "Russo One";color:#3A3D44;letter-spacing:.1em}
+.sv h3{font-size:26px;margin:auto 0 14px;padding-top:60px}
+.sv p{color:var(--mut);font-size:15px;max-width:330px}
+.sv .k{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sv .k span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 11px;border:1px solid #2E3036;color:#C9CBD0}
+.sv .ic{position:absolute;right:30px;top:30px;width:58px;height:66px;background:linear-gradient(140deg,#24262B,#101113);display:grid;place-items:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:background .4s}
+.sv:hover .ic{background:linear-gradient(140deg,var(--gold2),var(--gold3))}
+.sv .ic svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
+.sv:hover .ic svg{stroke:#140E04}
+.sv.ph{padding:0}
+.sv.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .5s,transform 1.2s}
+.sv.ph:hover img{opacity:.8;transform:scale(1.05)}
+.sv.ph .in{position:relative;margin-top:auto;padding:34px;background:linear-gradient(0deg,rgba(6,6,7,.95),transparent)}
+.sv.ph .in h3{padding:0;margin:0 0 10px}
+
+.tint{background:var(--bg2);border-block:1px solid var(--line);overflow:hidden}
+.tint .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:60px;align-items:center}
+.tint h2{margin:18px 0 22px}
+.tint p{color:var(--mut);max-width:460px}
+.ctrl{margin-top:34px;display:grid;gap:22px}
+.ctrl label{display:block;font:600 12px Onest;letter-spacing:.2em;text-transform:uppercase;color:#C9CBD0;margin-bottom:10px}
+.ctrl label b{color:var(--gold);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:400 15px "Russo One";padding:11px 16px;background:var(--bg);color:#C9CBD0;border:1px solid #2E3036;cursor:pointer;transition:all .2s}
+.chips button:hover{border-color:var(--gold)}
+.chips button.on{background:var(--gold);color:#140E04;border-color:var(--gold)}
+.law{margin-top:24px;padding:16px 20px;border-left:3px solid #3BD47A;background:rgba(59,212,122,.07);font-size:14px;color:#C9CBD0;transition:all .3s}
+.law.bad{border-color:#FF5A4E;background:rgba(255,90,78,.08)}
+.car{position:relative}
+.car svg{width:100%;height:auto;overflow:visible}
+.car .road{position:absolute;left:-10%;right:-10%;bottom:6%;height:2px;background:linear-gradient(90deg,transparent,#3A3D44,transparent)}
+.car .glow{position:absolute;inset:10% 5% 20%;background:radial-gradient(closest-side,rgba(227,181,91,.18),transparent);filter:blur(20px)}
+.win{transition:fill-opacity .6s ease}
+
+.lux{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:14px}
+.lux figure{position:relative;overflow:hidden;background:var(--bg3)}
+.lux img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter .6s;filter:saturate(.9)}
+.lux figure:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.lux figcaption{position:absolute;left:0;bottom:0;padding:16px 18px;font:600 12px Onest;letter-spacing:.18em;text-transform:uppercase;background:linear-gradient(0deg,rgba(0,0,0,.8),transparent);right:0}
+.lux .a{grid-column:1/6;grid-row:span 5}
+.lux .b{grid-column:6/10;grid-row:span 3}
+.lux .c{grid-column:10/13;grid-row:span 3}
+.lux .d{grid-column:6/9;grid-row:span 2}
+.lux .e{grid-column:9/13;grid-row:span 2}
+
+.works{overflow:hidden}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100vw - 1280px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.strip.drag{cursor:grabbing;scroll-snap-type:none}
+.strip figure{flex:0 0 auto;height:min(460px,62vh);scroll-snap-align:start;overflow:hidden;position:relative;background:var(--bg3)}
+.strip img{height:100%;width:auto;object-fit:cover;pointer-events:none;transition:transform 1s}
+.strip figure:hover img{transform:scale(1.04)}
+.strip figure:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.snav{display:flex;gap:10px}
+.snav button{width:58px;height:58px;background:var(--bg3);border:1px solid #2E3036;cursor:pointer;display:grid;place-items:center;transition:all .2s}
+.snav button:hover{background:var(--gold);border-color:var(--gold)}
+.snav button:hover svg{stroke:#140E04}
+.snav svg{width:22px;height:22px;stroke:var(--txt);fill:none;stroke-width:2.2}
+
+.light{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.light .pic{position:relative}
+.light .pic .hx{aspect-ratio:1/1.1547;overflow:hidden}
+.light .pic img{width:100%;height:100%;object-fit:cover}
+.light .pic .m{position:absolute;width:44%;right:-8%;bottom:-6%;border:6px solid var(--bg)}
+.light .pic .m img{aspect-ratio:3/4}
+.light h2{margin:18px 0 24px}
+.light p{color:var(--mut);max-width:520px}
+.light ul{list-style:none;margin:30px 0;display:grid;gap:14px}
+.light li{display:flex;gap:16px;align-items:flex-start;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.light li b{font:400 15px "Russo One";color:var(--gold);min-width:34px}
+
+.lounge{background:radial-gradient(800px 400px at 80% 0,rgba(221,233,255,.07),transparent 70%),var(--bg2);border-block:1px solid var(--line)}
+.lg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+.lg div{padding:28px;border:1px solid var(--line);background:rgba(6,6,7,.6)}
+.lg b{display:block;font:400 19px "Russo One";text-transform:uppercase;margin-bottom:8px}
+.lg span{color:var(--mut);font-size:14.5px}
+
+.rvw{columns:3;column-gap:16px}
+.rc{break-inside:avoid;margin-bottom:16px;padding:30px;background:var(--bg2);border:1px solid var(--line);position:relative;transition:border-color .3s,transform .3s}
+.rc:hover{border-color:#4A4335;transform:translateY(-4px)}
+.rc .st{color:var(--gold);letter-spacing:4px;font-size:15px}
+.rc p{margin:14px 0 20px;color:#D2D4D8;font-size:15.5px}
+.rc .who{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:14px}
+.rc .who small{color:var(--mut);font-weight:500}
+.rsum{display:flex;align-items:center;gap:22px}
+.rsum b{font:400 64px "Russo One"}
+.rsum small{color:var(--mut);display:block}
+.rsum .st{color:var(--gold);letter-spacing:4px}
+
+.book{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
+.book .l{position:relative;overflow:hidden;min-height:560px}
+.book .l img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.book .l .c{position:absolute;left:0;right:0;bottom:0;padding:36px;background:linear-gradient(0deg,rgba(6,6,7,.96) 30%,transparent)}
+.book .l h3{font-size:30px;margin-bottom:16px}
+.book .l a.t{display:block;font:400 clamp(26px,2.6vw,36px) "Russo One";margin-bottom:6px}
+.book .l .mut{color:var(--mut);font-size:15px}
+form{padding:46px;background:var(--bg2);display:grid;gap:16px;align-content:start}
+form h3{font-size:30px;margin-bottom:6px}
+form p{color:var(--mut);font-size:15px;margin-bottom:8px}
+.f label{display:block;font:600 11px Onest;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.f input,.f select,.f textarea{width:100%;background:var(--bg);border:1px solid #2E3036;color:var(--txt);font:500 16px Onest;padding:15px 16px;outline:none;transition:border-color .2s;border-radius:0;-webkit-appearance:none;appearance:none}
+.f select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E3B55B' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--gold)}
+.f textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{margin-top:6px}
+.chan{display:flex;gap:10px;flex-wrap:wrap}
+.chan a{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid #2E3036;font-weight:700;font-size:14px;transition:border-color .2s,background .2s}
+.chan a:hover{border-color:var(--gold);background:var(--bg3)}
+.chan svg{width:20px;height:20px}
+
+.map{margin-top:16px;border:1px solid var(--line);height:420px;filter:grayscale(1) invert(.92) contrast(.9) hue-rotate(180deg)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.info{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:16px}
+.info div{background:var(--bg);padding:26px}
+.info small{display:block;font:600 11px Onest;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.info b{font-weight:700;font-size:16px}
+
+footer{border-top:1px solid var(--line);padding:40px 0 110px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:44px;}
+.mbar{display:none}
+
+@media(max-width:1080px){
+  .svc{grid-template-columns:1fr 1fr}
+  .rvw{columns:2}
+  .lg{grid-template-columns:1fr 1fr}
+  .info{grid-template-columns:1fr 1fr}
+}
+@media(max-width:880px){
+  .nav ul{display:none}
+  .nav .tel{margin-left:auto;font-size:16px}
+  .logo img{height:42px}
+  .hero{min-height:auto;padding:110px 0 50px}
+  .hero .wrap,.tint .wrap,.light,.book{grid-template-columns:1fr}
+  .hframe{justify-self:start;width:min(280px,70%);order:-1;margin-bottom:-10px}
+  .hstats{margin-top:40px}
+  .hstats div{padding-right:12px}.hstats div+div{padding-left:12px}
+  section{padding:84px 0}
+  .lux{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .lux figure{grid-column:auto!important;grid-row:auto!important;aspect-ratio:3/4}
+  .lux .a{grid-column:span 2!important;aspect-ratio:4/5}
+  .lux .e{grid-column:span 2!important;aspect-ratio:4/3}
+  .light .pic{width:86%}
+  .book .l{min-height:460px}
+  form{padding:28px 20px}
+  .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;gap:8px}
+  .mbar .btn{flex:1;padding:16px 10px;font-size:13px}
+}
+@media(max-width:600px){
+  .svc,.lg,.info{grid-template-columns:1fr}
+  .rvw{columns:1}
+  .sv{min-height:280px}
+  .two{grid-template-columns:1fr}
+  .hstats small{font-size:11.5px}
+  .tick span{font-size:20px;gap:40px;padding:0 20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#" class="logo"><img src="img/logo.png" alt="BlackToner48"></a>
+    <ul>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#tint">Тонировка</a></li>
+      <li><a href="#works">Работы</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+    <a class="tel" href="tel:+79699715065"><i></i>+7 969 971-50-65</a>
+  </div>
+</header>
+
+<section class="hero">
+  <canvas id="gl"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="tag rv">Детейлинг-центр · Липецк</span>
+      <h1 class="rv d1"><span>Тонировка.</span><span class="o">Плёнка.</span><span class="g">Керамика.</span></h1>
+      <p class="lead rv d2">Затемняем стёкла, бронируем кузов и фары, ставим Bi-LED, полируем и моем. Чистые боксы под сотовым светом, кофе в комнате ожидания и прозрачная дверь, чтобы видеть, как работаем.</p>
+      <div class="cta rv d3">
+        <a class="btn btn-g" href="#book">Записаться</a>
+        <a class="btn btn-o" href="https://wa.me/79699715065" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 01-6.6-5.8c-.5-.7-1.1-1.9-1.1-3.1s.6-1.8.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.4z"/></svg>WhatsApp</a>
+      </div>
+      <div class="hstats rv d3">
+        <div><b class="g">5.0</b><small>рейтинг в 2ГИС, 45 оценок</small></div>
+        <div><b>10-20</b><small>ежедневно, без выходных</small></div>
+        <div><b>до 4</b><small>машин одновременно</small></div>
+      </div>
+    </div>
+    <div class="hframe rv d2"><div class="hx"><img src="img/hero.jpg" alt="Ford Mustang в боксе BlackToner48 под сотовым светом"></div></div>
+  </div>
+</section>
+
+<div class="tick"><div id="tk"></div></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag rv">Услуги</span><h2 class="rv d1">Что делаем<br><span class="g">с вашим авто</span></h2></div>
+      <p class="rv d2">Плёнки подбираем на месте: покажем образцы, расскажем разницу и предложим несколько вариантов под ваш вкус.</p>
+    </div>
+    <div class="svc">
+      <div class="sv ph rv"><img src="img/tint.jpg" alt="Мастер тонирует стекло" loading="lazy"><div class="in"><span class="n">01</span><h3>Тонировка стёкол</h3><p>Задняя полусфера, полоса на лобовое, лайтовая или глухая. Плёнки Lumar и Rayno.</p></div></div>
+      <div class="sv rv d1"><span class="n">02</span><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><h3>Защитная плёнка</h3><p>Полиуретан на кузов, фары, туманки и катафоты. Защита от сколов и песка.</p><div class="k"><span>кузов</span><span>фары</span><span>оптика</span></div></div>
+      <div class="sv rv d2"><span class="n">03</span><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg></span><h3>Керамика</h3><p>Керамическое покрытие кузова и дисков: глубокий блеск и грязь отходит легче.</p><div class="k"><span>кузов</span><span>диски</span></div></div>
+      <div class="sv rv"><span class="n">04</span><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 018 8M8 12a4 4 0 014-4"/></svg></span><h3>Полировка</h3><p>Полировка кузова и стёкол. Убираем царапины с лобового без искажений.</p><div class="k"><span>кузов</span><span>лобовое</span></div></div>
+      <div class="sv ph rv d1"><img src="img/lights.jpg" alt="Реставрация фар" loading="lazy"><div class="in"><span class="n">05</span><h3>Свет и фары</h3><p>Замена ксенона на Bi-LED модули, внутренняя и наружная реставрация фар.</p></div></div>
+      <div class="sv rv d2"><span class="n">06</span><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 01-12 0c0-3.5 3-7 6-11z"/></svg></span><h3>Мойка и химчистка</h3><p>Комплексная и бесконтактная мойка, мойка двигателя, химчистка салона.</p><div class="k"><span>комплекс от 2 000 ₽</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="tint">
+  <div class="wrap">
+    <div>
+      <span class="tag rv">Примерочная</span>
+      <h2 class="rv d1">Подберите<br><span class="g">процент</span></h2>
+      <p class="rv d2">Чем меньше число, тем темнее стекло. Выберите затемнение для передних и задних стёкол и посмотрите, как будет выглядеть машина.</p>
+      <div class="ctrl rv d3">
+        <div><label>Задние стёкла: <b id="rl">15%</b></label><div class="chips" id="rear"></div></div>
+        <div><label>Передние стёкла: <b id="fl">75%</b></label><div class="chips" id="front"></div></div>
+      </div>
+      <div class="law" id="law"></div>
+    </div>
+    <div class="car rv d2">
+      <div class="glow"></div>
+      <svg viewBox="0 0 820 300" aria-label="Схема тонировки автомобиля">
+        <defs>
+          <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3D44"/><stop offset=".45" stop-color="#17181B"/><stop offset="1" stop-color="#050506"/></linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9D6EA"/><stop offset="1" stop-color="#6F7C90"/></linearGradient>
+          <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD88A"/><stop offset="1" stop-color="#7A561A"/></linearGradient>
+          <clipPath id="wf"><path d="M286 104 L408 104 L408 150 L236 150 Z"/></clipPath>
+          <clipPath id="wr"><path d="M418 104 L540 104 Q552 105 560 114 L598 150 L418 150 Z"/></clipPath>
+        </defs>
+        <ellipse cx="410" cy="262" rx="380" ry="14" fill="#000" opacity=".7"/>
+        <path d="M48 228 L50 192 Q54 170 86 164 L208 150 Q240 120 272 98 Q290 84 318 82 L520 82 Q548 82 570 98 L640 148 L738 162 Q770 168 774 196 L776 228 Q776 238 764 238 L60 238 Q48 238 48 228 Z" fill="url(#body)"/>
+        <path d="M86 164 L208 150 L640 148 L738 162" stroke="#5A5E66" stroke-width="1.5" fill="none" opacity=".7"/>
+        <path d="M70 196 L770 196" stroke="#E3B55B" stroke-width="1" opacity=".35"/>
+        <g clip-path="url(#wf)"><rect x="220" y="100" width="200" height="60" fill="url(#sky)"/><path d="M330 150 Q332 118 350 116 Q368 118 368 150 Z" fill="#2A2C31"/><rect class="win" id="tf" x="220" y="100" width="200" height="60" fill="#030304" fill-opacity=".25"/></g>
+        <g clip-path="url(#wr)"><rect x="410" y="100" width="200" height="60" fill="url(#sky)"/><path d="M470 150 Q472 120 490 118 Q508 120 508 150 Z" fill="#2A2C31"/><rect class="win" id="tr" x="410" y="100" width="200" height="60" fill="#030304" fill-opacity=".85"/></g>
+        <path d="M286 104 L408 104 L408 150 L236 150 Z M418 104 L540 104 Q552 105 560 114 L598 150 L418 150 Z" fill="none" stroke="#0A0A0B" stroke-width="5"/>
+        <path d="M60 182 L96 180" stroke="#FFD88A" stroke-width="6" stroke-linecap="round"/>
+        <path d="M748 176 L770 182" stroke="#FF3B30" stroke-width="6" stroke-linecap="round"/>
+        <g><circle cx="200" cy="236" r="48" fill="#0A0A0B"/><circle cx="200" cy="236" r="34" fill="none" stroke="url(#rim)" stroke-width="6"/><circle cx="200" cy="236" r="8" fill="url(#rim)"/></g>
+        <g><circle cx="630" cy="236" r="48" fill="#0A0A0B"/><circle cx="630" cy="236" r="34" fill="none" stroke="url(#rim)" stroke-width="6"/><circle cx="630" cy="236" r="8" fill="url(#rim)"/></g>
+      </svg>
+      <div class="road"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag rv">Студия</span><h2 class="rv d1">Свет, <span class="g">в котором</span><br>видно всё</h2></div>
+      <p class="rv d2">Сотовый потолок даёт ровный свет без теней: каждый микрон плёнки и каждая царапина как на ладони.</p>
+    </div>
+    <div class="lux">
+      <figure class="a rv"><img src="img/hex1.jpg" alt="Бокс BlackToner48 с сотовым светом" loading="lazy"><figcaption>Бокс под сотовым светом</figcaption></figure>
+      <figure class="b rv d1"><img src="img/night.jpg" alt="Здание BlackToner48 вечером" loading="lazy"><figcaption>Переулок Попова, 4/8</figcaption></figure>
+      <figure class="c rv d2"><img src="img/hex2.jpg" alt="Автомобиль в боксе" loading="lazy"></figure>
+      <figure class="d rv d1"><img src="img/tesla.jpg" alt="Tesla на оклейке" loading="lazy"></figure>
+      <figure class="e rv d2"><img src="img/facade.jpg" alt="Фасад BlackToner48" loading="lazy"><figcaption>Въезд в боксы</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="works" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag rv">Работы</span><h2 class="rv d1">Из нашего <span class="g">бокса</span></h2></div>
+      <div class="snav rv"><button id="pv" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="nx" aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap light">
+    <div class="pic rv">
+      <div class="hx"><img src="img/crew.jpg" alt="Мастер BlackToner48 у стены с логотипом" loading="lazy"></div>
+      <div class="m"><img src="img/lights2.jpg" alt="Фары после реставрации" loading="lazy"></div>
+    </div>
+    <div>
+      <span class="tag rv">Свет</span>
+      <h2 class="rv d1">Сделаю<br>ночную жизнь <span class="g">ярче</span></h2>
+      <p class="rv d2">Это написано у нас на спине, и это про фары. Меняем старый ксенон на Bi-LED модули, восстанавливаем помутневшие фары изнутри и снаружи, а потом защищаем их плёнкой.</p>
+      <ul class="rv d3">
+        <li><b>01</b><span>Bi-LED модули вместо старого ксенона</span></li>
+        <li><b>02</b><span>Внутренняя и наружная реставрация фар</span></li>
+        <li><b>03</b><span>Бронеплёнка на фары, туманки и катафоты</span></li>
+      </ul>
+      <a class="btn btn-g rv d3" href="#book">Обсудить свет</a>
+    </div>
+  </div>
+</section>
+
+<section class="lounge">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag rv">Пока ждёте</span><h2 class="rv d1">Комната <span class="g">ожидания</span></h2></div>
+      <p class="rv d2">Тонировка задней полусферы занимает около двух часов. Их можно провести с комфортом.</p>
+    </div>
+    <div class="lg">
+      <div class="rv"><b>Диван и ТВ</b><span>Отдельная клиентская зона с телевизором.</span></div>
+      <div class="rv d1"><b>Чай и кофе</b><span>Нальём на месте или с собой.</span></div>
+      <div class="rv d2"><b>Wi-Fi</b><span>Можно поработать, пока работаем мы.</span></div>
+      <div class="rv"><b>Прозрачная дверь</b><span>Видно, что происходит с вашей машиной.</span></div>
+      <div class="rv d1"><b>Без выходных</b><span>Ежедневно с 10:00 до 20:00.</span></div>
+      <div class="rv d2"><b>Оплата</b><span>Наличными или переводом с карты.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag rv">Отзывы из 2ГИС</span><h2 class="rv d1">Говорят <span class="g">клиенты</span></h2></div>
+      <div class="rsum rv d2"><b class="g">5.0</b><div><span class="st">★★★★★</span><small>45 оценок в 2ГИС</small></div></div>
+    </div>
+    <div class="rvw" id="rvw"></div>
+  </div>
+</section>
+
+<section id="contacts" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" id="book">
+      <div class="l rv">
+        <img src="img/night.jpg" alt="BlackToner48 вечером" loading="lazy">
+        <div class="c">
+          <span class="tag">Контакты</span>
+          <h3 style="margin-top:16px">Переулок Попова, 4/8</h3>
+          <a class="t g" href="tel:+79699715065">+7 969 971-50-65</a>
+          <div class="mut">Липецк, 1 этаж · ежедневно 10:00-20:00</div>
+          <div class="chan" style="margin-top:22px">
+            <a href="https://wa.me/79699715065" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 01-6.6-5.8c-.5-.7-1.1-1.9-1.1-3.1s.6-1.8.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.4z"/></svg>WhatsApp</a>
+            <a href="https://t.me/+79699715065" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#229ED9"><path d="M21.9 4.3l-3.2 15c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.4 1.6z"/></svg>Telegram</a>
+            <a href="https://vk.ru/black_toner48" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#0077FF"><path d="M13 19c-7 0-11-5-11-13h3.5c.1 6 2.8 8.5 4.9 9V6h3.3v5.2c2-.2 4.2-2.6 4.9-5.2H22c-.6 3.2-3 5.6-4.6 6.6 1.7.8 4.3 2.8 5.3 6.4h-3.6c-.8-2.5-2.8-4.4-5.4-4.7V19H13z"/></svg>ВКонтакте</a>
+          </div>
+        </div>
+      </div>
+      <form id="fm" class="rv d1">
+        <span class="tag">Запись</span>
+        <h3>Записаться <span class="g">в бокс</span></h3>
+        <p>Заполните поля, и сообщение откроется в WhatsApp. Останется нажать «отправить».</p>
+        <div class="two f">
+          <div><label for="fn">Имя</label><input id="fn" required placeholder="Как к вам обращаться"></div>
+          <div><label for="fc">Автомобиль</label><input id="fc" required placeholder="Марка и модель"></div>
+        </div>
+        <div class="f"><label for="fs">Услуга</label><select id="fs"><option>Тонировка стёкол</option><option>Защитная плёнка</option><option>Керамика</option><option>Полировка кузова или стёкол</option><option>Bi-LED и реставрация фар</option><option>Химчистка салона</option><option>Мойка</option><option>Нужна консультация</option></select></div>
+        <div class="f"><label for="fx">Комментарий</label><textarea id="fx" placeholder="Например: тонировка задней полусферы 15%, удобно в субботу"></textarea></div>
+        <button class="btn btn-g" type="submit">Отправить в WhatsApp</button>
+      </form>
+    </div>
+    <div class="info rv">
+      <div><small>Адрес</small><b>Липецк, переулок Попова, 4/8, 1 этаж</b></div>
+      <div><small>Часы</small><b>Ежедневно 10:00-20:00</b></div>
+      <div><small>Телефон</small><b><a href="tel:+79699715065">+7 969 971-50-65</a></b></div>
+      <div><small>Оплата</small><b>Наличные, перевод с карты</b></div>
+    </div>
+    <div class="map rv"><iframe loading="lazy" title="Карта" src="https://yandex.ru/map-widget/v1/?ll=39.578106%2C52.623443&z=16&pt=39.578106%2C52.623443%2Cpm2blkl"></iframe></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="BlackToner48">
+    <div>BlackToner48 · детейлинг-центр в Липецке · 2026</div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-g" href="tel:+79699715065">Позвонить</a><a class="btn btn-o" href="#book">Записаться</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const R=[
+['Александр Третьяков','14 марта 2026','Тонируюсь в BlackToner48 плёнкой Lumar не первый год,сегодня предложили плёнку RAYNO, это небо и земля!!!видимость из салона намного лучше чем у Lumar, более чёткая, без искажений,силуэты не расплываются!Снаружи более насыщенный! всё расскажут и покажут,предложат несколько вариантов на ваш вкус.В BlackToner48 клиент на первом месте,а не просто зарабатывание денег.'],
+['Михаил Владимирович','27 октября 2024','Благодарю ребят за хорошую работу! Затонировали 4 задних стекла и полосу сверху лобового. Ценник адекватный, справились за 2 часа.<br>Комната отдыха посетителей с чаем, кофе, диваном и телевизором.<br>Проконсультировали по полировке царапин на стёклах.<br>Отдельный плюс, что работают в выходные!'],
+['Артем Кудаев','22 декабря 2025','Обслуживание отличное.Приехал поменять старый ксенон на билед модули . Сделали все качественно восстановили фары. Все было супер,спасибо за хороший свет в моем автомобиле.'],
+['Jay Karl','22 сентября 2022','Тонировка стекол. Опытные сотрудники, быстрая работа(5 стекол авто за 2 часа). Консультация. Выгодная цена. Комната ожидания(комфортная, телевизор, чай, кофе, прозрачная дверь-наблюдение о ходе работ)'],
+['Макс Игорьков','22 октября 2022','Это лучшие Ребята !! Делали, тонер, бронеплёнку на фары, туманки, катафоты !! Керамику кузова и дисков !! Всё Пушка !! Очень советую, знают своё дело !!!<br>Процветания и успехов Вам !!'],
+['Олеся Дручинина','27 марта 2026','Спасибо большое за качественное обслуживание, прекрасный сервис, чистые боксы, уютная комната для ожидания, профессиональных мастеров. Машину затонировали идеально.'],
+['Надин Бондина','2 апреля 2023','Отличное место, ребята молодцы! Отдельное спасибо, Егору, отполировал лобовое стекло автомобиля! От царапин не осталось и следа, я очень довольна! Стекло как новое, нет ни какого искажения. Очень рекомендую'],
+['Юлия Шержукова','20 февраля 2025','Отличная мойка! Машина после комплексной мойки выглядит идеально. Быстро, качественно, вежливый персонал. Благодарю за работу!'],
+['Антон Мещеряков','13 июля 2025','Лучше мастеров, чем тут во всем Липецке не найти. Делают качественно и быстро. Выбор тонировки огромный, а также хорошие ценны на оказываемые услуги.<br>Всем рекомендую!!!!']
+];
+$('#rvw').innerHTML=R.map((r,i)=>`<div class="rc rv${i%3?' d'+(i%3):''}"><span class="st">★★★★★</span><p>${r[2]}</p><div class="who">${r[0]}<small>2ГИС, ${r[1]}</small></div></div>`).join('');
+
+const T=['Тонировка','Бронеплёнка','Керамика','Полировка','Bi-LED','Реставрация фар','Химчистка','Мойка'];
+$('#tk').innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join('');
+
+const W=['w1','w2','w3','w4','w5','w6','w7','w8','w9','w10','w11','w12','w13','w14'];
+$('#strip').innerHTML=W.map(w=>`<figure><img src="img/${w}.jpg" alt="Работа BlackToner48" loading="lazy"></figure>`).join('');
+const st=$('#strip');
+$('#pv').onclick=()=>st.scrollBy({left:-500,behavior:'smooth'});
+$('#nx').onclick=()=>st.scrollBy({left:500,behavior:'smooth'});
+let dx=null,sl=0;
+st.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;sl=st.scrollLeft;st.classList.add('drag')});
+addEventListener('pointermove',e=>{if(dx!==null)st.scrollLeft=sl-(e.clientX-dx)});
+addEventListener('pointerup',()=>{dx=null;st.classList.remove('drag')});
+
+const V=[5,15,20,35,50,75],F=[35,50,70,75,85];let rv=15,fv=75;
+function tint(){
+  $('#tr').setAttribute('fill-opacity',(1-rv/100)*.97);
+  $('#tf').setAttribute('fill-opacity',(1-fv/100)*.97);
+  $('#rl').textContent=rv+'%';$('#fl').textContent=fv+'%';
+  document.querySelectorAll('#rear button').forEach(b=>b.classList.toggle('on',+b.dataset.v===rv));
+  document.querySelectorAll('#front button').forEach(b=>b.classList.toggle('on',+b.dataset.v===fv));
+  const ok=fv>=70,l=$('#law');l.classList.toggle('bad',!ok);
+  l.textContent=ok?'По закону лобовое и передние боковые стёкла должны пропускать не меньше 70% света. Так всё в порядке, задние можно затемнять как угодно.':'Передние стёкла темнее 70% светопропускания: по закону так нельзя, будет штраф. Подскажем допустимые плёнки.';
+}
+$('#rear').innerHTML=V.map(v=>`<button data-v="${v}">${v}%</button>`).join('');
+$('#front').innerHTML=F.map(v=>`<button data-v="${v}">${v}%</button>`).join('');
+$('#rear').onclick=e=>{const b=e.target.closest('button');if(b){rv=+b.dataset.v;tint()}};
+$('#front').onclick=e=>{const b=e.target.closest('button');if(b){fv=+b.dataset.v;tint()}};
+tint();
+
+$('#fm').onsubmit=e=>{e.preventDefault();
+  const t=`Здравствуйте! Хочу записаться.\nИмя: ${$('#fn').value}\nАвто: ${$('#fc').value}\nУслуга: ${$('#fs').value}`+($('#fx').value.trim()?`\nКомментарий: ${$('#fx').value.trim()}`:'');
+  open('https://wa.me/79699715065?text='+encodeURIComponent(t),'_blank');
+};
+
+const hd=$('#hd');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>20),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
+(function(){
+  const cv=$('#gl');if(!window.THREE)return;
+  let rd;try{rd=new THREE.WebGLRenderer({canvas:cv,antialias:true})}catch(e){return}
+  rd.setPixelRatio(Math.min(devicePixelRatio,2));rd.setClearColor(0x060607,1);
+  const sc=new THREE.Scene();sc.fog=new THREE.Fog(0x060607,4,26);
+  const cam=new THREE.PerspectiveCamera(62,1,.1,60);cam.position.set(0,0,0);
+  const s=1.1,h=Math.sqrt(3)*s,C=12,Rw=22;
+  const edges=[];
+  for(let c=-C;c<=C;c++)for(let r=0;r<Rw;r++){
+    const cx=c*1.5*s,cz=-r*h-(c&1?h/2:0);
+    for(let i=0;i<3;i++){const a1=Math.PI/3*i,a2=Math.PI/3*(i+1);
+      const x1=cx+s*Math.cos(a1),z1=cz+s*Math.sin(a1),x2=cx+s*Math.cos(a2),z2=cz+s*Math.sin(a2);
+      edges.push([(x1+x2)/2,(z1+z2)/2,Math.atan2(z2-z1,x2-x1)])}
+  }
+  const mk=(w,op,y)=>{const g=new THREE.PlaneGeometry(s*.9,w);g.rotateX(-Math.PI/2);
+    const m=new THREE.InstancedMesh(g,new THREE.MeshBasicMaterial({color:0xF4F8FF,transparent:true,opacity:op,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:true}),edges.length);
+    const o=new THREE.Object3D();edges.forEach((e,i)=>{o.position.set(e[0],y,e[1]);o.rotation.set(0,-e[2],0);o.updateMatrix();m.setMatrixAt(i,o.matrix)});return m};
+  const grp=new THREE.Group();
+  grp.add(mk(.05,1,2.6),mk(.22,.12,2.58),mk(.07,.16,-2.6),mk(.3,.04,-2.6));
+  sc.add(grp);
+  const fl=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.MeshBasicMaterial({color:0x0b0b0d,transparent:true,opacity:.55}));fl.rotation.x=-Math.PI/2;fl.position.y=-2.55;sc.add(fl);
+  const gN=120,gp=new Float32Array(gN*3);for(let i=0;i<gN;i++){gp[i*3]=(Math.random()-.5)*14;gp[i*3+1]=(Math.random()-.5)*4;gp[i*3+2]=-Math.random()*24}
+  const gg=new THREE.BufferGeometry();gg.setAttribute('position',new THREE.BufferAttribute(gp,3));
+  const dot=document.createElement('canvas');dot.width=dot.height=32;const x=dot.getContext('2d'),gr=x.createRadialGradient(16,16,0,16,16,16);gr.addColorStop(0,'rgba(255,216,138,1)');gr.addColorStop(1,'rgba(255,216,138,0)');x.fillStyle=gr;x.fillRect(0,0,32,32);
+  const pts=new THREE.Points(gg,new THREE.PointsMaterial({size:.08,map:new THREE.CanvasTexture(dot),transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));sc.add(pts);
+  let mx=0,my=0,tx=0,ty=0;
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+  function size(){const w=cv.clientWidth,hh=cv.clientHeight;rd.setSize(w,hh,false);cam.aspect=w/hh;cam.updateProjectionMatrix()}
+  size();addEventListener('resize',size);
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches,clk=new THREE.Clock();
+  let vis=true,run=false;new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!run)loop()}).observe(cv);
+  function loop(){
+    const t=clk.getElapsedTime();
+    tx+=(mx-tx)*.04;ty+=(my-ty)*.04;
+    grp.position.z=(t*.9)%(h*2);
+    cam.rotation.set(.08-ty*.25,-tx*.5,0);
+    const p=gg.attributes.position.array;for(let i=0;i<gN;i++){p[i*3+2]+=.03;if(p[i*3+2]>1)p[i*3+2]=-24}gg.attributes.position.needsUpdate=true;
+    rd.render(sc,cam);run=vis&&!still;
+    if(run)requestAnimationFrame(loop);
+  }
+  loop();
+})();
+</script>
+</body>
+</html>
